@@ -2,6 +2,11 @@
 
 A browser-only release checklist for testing TriAge against a separate website.
 
+## Live demo
+
+- [TriAge dashboard](https://p01--triage-devops-automation--9rxbs958tyg4.code.run/) — sign in and run tests.
+- [Release Checklist demo app](https://lucent-sprite-f1a6eb.netlify.app/) — the website TriAge tests.
+
 The site has no build step and needs no environment variables. Serve the repository root with any static host. The entry point is `index.html`.
 
 ## Demo flow
