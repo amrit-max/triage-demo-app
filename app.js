@@ -34,6 +34,7 @@ input.addEventListener("input", () => input.setCustomValidity(""));
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
+  form.reset();
   const name = input.value.trim();
   if (!name) {
     input.setCustomValidity("Enter a task name.");
