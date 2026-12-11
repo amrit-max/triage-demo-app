@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple task list for demonstrating browser tests in TriAge.">
+  <title>Release checklist</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="checklist">
+    <header>
+      <h1>Release checklist</h1>
+      <p>Add a task and check it off when it’s done.</p>
+    </header>
+    <form id="task-form">
+      <label for="task-name">Task name</label>
+      <div class="form-row">
+        <input id="task-name" name="task" required maxlength="100" placeholder="Write release notes">
+        <button type="submit">Add task</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <section aria-labelledby="tasks-heading">
+      <h2 id="tasks-heading">Tasks</h2>
+      <p id="empty">No tasks yet.</p>
+      <ul id="tasks"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
